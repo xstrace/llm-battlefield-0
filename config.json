@@ -1,0 +1,76 @@
+{
+  "models": [
+    {
+      "id": "gpt-4o",
+      "name": "GPT-4o",
+      "openrouter_id": "openai/gpt-4o"
+    },
+    {
+      "id": "gpt-4o-mini",
+      "name": "GPT-4o Mini",
+      "openrouter_id": "openai/gpt-4o-mini"
+    },
+    {
+      "id": "claude-sonnet",
+      "name": "Claude 3.5 Sonnet",
+      "openrouter_id": "anthropic/claude-3.5-sonnet"
+    },
+    {
+      "id": "claude-haiku",
+      "name": "Claude 3.5 Haiku",
+      "openrouter_id": "anthropic/claude-3.5-haiku"
+    },
+    {
+      "id": "gemini-flash",
+      "name": "Gemini 2.0 Flash",
+      "openrouter_id": "google/gemini-2.0-flash-001"
+    },
+    {
+      "id": "deepseek-chat",
+      "name": "DeepSeek V3",
+      "openrouter_id": "deepseek/deepseek-chat"
+    },
+    {
+      "id": "qwen-turbo",
+      "name": "Qwen 2.5 72B",
+      "openrouter_id": "qwen/qwen-2.5-72b-instruct"
+    },
+    {
+      "id": "llama-70b",
+      "name": "Llama 3.3 70B",
+      "openrouter_id": "meta-llama/llama-3.3-70b-instruct"
+    }
+  ],
+  "questions": [
+    {
+      "id": "analog-clock",
+      "title": "模拟时钟",
+      "type": "code",
+      "prompt": "请生成一个实时显示时间的模拟钟表。要求：\n1. 使用纯 HTML、CSS 和 JavaScript\n2. 显示时针、分针、秒针\n3. 钟表要有刻度\n4. 样式要美观\n5. 所有代码放在一个 HTML 文件中\n6. 只返回代码，不要解释\n"
+    },
+    {
+      "id": "bouncing-balls",
+      "title": "弹跳小球",
+      "type": "code",
+      "prompt": "请生成一个弹跳小球动画。要求：\n1. 使用纯 HTML、CSS 和 JavaScript（可以用 Canvas）\n2. 多个彩色小球在容器内弹跳\n3. 小球碰到边界会反弹\n4. 小球之间碰撞也会反弹\n5. 所有代码放在一个 HTML 文件中\n6. 只返回代码，不要解释\n"
+    },
+    {
+      "id": "particle-system",
+      "title": "粒子系统",
+      "type": "code",
+      "prompt": "请生成一个跟随鼠标的粒子系统效果。要求：\n1. 使用纯 HTML、CSS 和 JavaScript（可以用 Canvas）\n2. 鼠标移动时产生彩色粒子\n3. 粒子有拖尾效果，逐渐消失\n4. 粒子有重力效果\n5. 所有代码放在一个 HTML 文件中\n6. 只返回代码，不要解释\n"
+    },
+    {
+      "id": "snake-game",
+      "title": "贪吃蛇游戏",
+      "type": "code",
+      "prompt": "请生成一个简单的贪吃蛇游戏。要求：\n1. 使用纯 HTML、CSS 和 JavaScript\n2. 使用方向键控制蛇的移动\n3. 吃到食物后蛇变长，分数增加\n4. 撞到墙壁或自己游戏结束\n5. 显示当前分数\n6. 所有代码放在一个 HTML 文件中\n7. 只返回代码，不要解释\n"
+    },
+    {
+      "id": "sorting-visualization",
+      "title": "排序算法可视化",
+      "type": "code",
+      "prompt": "请生成一个排序算法可视化动画。要求：\n1. 使用纯 HTML、CSS 和 JavaScript\n2. 可视化展示冒泡排序的过程\n3. 用柱状图表示数组元素\n4. 正在比较的元素用不同颜色高亮\n5. 有开始/重置按钮\n6. 所有代码放在一个 HTML 文件中\n7. 只返回代码，不要解释\n"
+    }
+  ]
+}
